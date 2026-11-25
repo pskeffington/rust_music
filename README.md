@@ -1,5 +1,9 @@
 # rust_music
 
+[![macOS local build: passing](https://img.shields.io/badge/macOS%20local%20build-passing-brightgreen)](docs/CODEX_MACOS_V1_DELIVERABLE.md)
+
+Recorded macOS build and offline gate passed at `de94d07` (2026-10-31); historical source-specific evidence, not current-head CI or release acceptance.
+
 **A lightweight, native, locally authored lossless music engine for Rust_Boy.** Designed to stay alive on minimal handheld/desktop systems, run offline, and ship independently of the host shell.
 
 All runtime codecs are ours. All Cargo dependencies are local workspace paths. No external playback/decoder libraries, registry packages, network or downloaded assets are required. The OS and preinstalled Rust standard toolchain are the only platform prerequisites. MIT licensed.
